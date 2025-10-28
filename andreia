@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dra. Andréia Monteiro - Pneumologista</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --cor-principal: #D1C0EF;
+            --cor-destaque: #4B2757;
+        }
+        
+        .bg-principal {
+            background-color: var(--cor-principal);
+        }
+        
+        .bg-destaque {
+            background-color: var(--cor-destaque);
+        }
+        
+        .text-destaque {
+            color: var(--cor-destaque);
+        }
+        
+        .border-destaque {
+            border-color: var(--cor-destaque);
+        }
+        
+        .hover-destaque:hover {
+            background-color: #5d2f6b;
+        }
+        
+        .fade-in {
+            animation: fadeIn 1s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(75, 39, 87, 0.15);
+        }
+        
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background-color: #25d366;
+            color: white;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 3px #999;
+            z-index: 100;
+            transition: all 0.3s ease;
+        }
+        
+        .whatsapp-float:hover {
+            background-color: #128c7e;
+            transform: scale(1.1);
+        }
+        
+        .photo-placeholder {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            border: 2px dashed #dee2e6;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 200px;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+        }
+        
+        .photo-placeholder:hover {
+            border-color: #4B2757;
+            background: linear-gradient(135deg, #D1C0EF 0%, #f8f9fa 100%);
+        }
+    </style>
+</head>
+<body class="font-sans">
+    <!-- Hero Section -->
+    <header class="bg-principal min-h-full py-20 px-6">
+        <div class="max-w-6xl mx-auto text-center fade-in">
+            <h1 class="text-5xl md:text-6xl font-bold text-destaque mb-4">
+                Dra. Andréia Monteiro
+            </h1>
+            <p class="text-2xl md:text-3xl text-destaque mb-8 font-light">
+                Pneumologista
+            </p>
+            <p class="text-3xl md:text-4xl text-destaque font-semibold mb-12 leading-relaxed">
+                Transforme sua respiração,<br>transforme sua vida.
+            </p>
+            <a href="#contato" class="inline-block bg-destaque hover-destaque text-white font-bold text-xl px-10 py-4 rounded-full transition-all duration-300 shadow-lg hover:shadow-xl">
+                Agende sua consulta!
+            </a>
+        </div>
+    </header>
+
+    <!-- Especialidades Section -->
+    <section class="py-20 px-6 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-bold text-center text-destaque mb-16">
+                Especialidades
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Card Asma -->
+                <div class="bg-white border-2 border-destaque rounded-2xl p-8 text-center card-hover">
+                    <div class="mb-6">
+                        <svg class="w-16 h-16 mx-auto" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="40" fill="#D1C0EF"/>
+                            <path d="M30 50 Q40 35, 50 50 T70 50" stroke="#4B2757" stroke-width="4" fill="none"/>
+                            <path d="M30 60 Q40 45, 50 60 T70 60" stroke="#4B2757" stroke-width="4" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-destaque mb-3">Asma</h3>
+                    <p class="text-gray-600">Diagnóstico e tratamento especializado</p>
+                </div>
+
+                <!-- Card DPOC -->
+                <div class="bg-white border-2 border-destaque rounded-2xl p-8 text-center card-hover">
+                    <div class="mb-6">
+                        <svg class="w-16 h-16 mx-auto" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="40" fill="#D1C0EF"/>
+                            <path d="M35 50 C35 35, 65 35, 65 50 C65 65, 35 65, 35 50" stroke="#4B2757" stroke-width="4" fill="none"/>
+                            <circle cx="50" cy="50" r="15" stroke="#4B2757" stroke-width="3" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-destaque mb-3">DPOC</h3>
+                    <p class="text-gray-600">Cuidado integral e acompanhamento</p>
+                </div>
+
+                <!-- Card Tabagismo -->
+                <div class="bg-white border-2 border-destaque rounded-2xl p-8 text-center card-hover">
+                    <div class="mb-6">
+                        <svg class="w-16 h-16 mx-auto" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="40" fill="#D1C0EF"/>
+                            <line x1="30" y1="30" x2="70" y2="70" stroke="#4B2757" stroke-width="5" stroke-linecap="round"/>
+                            <line x1="70" y1="30" x2="30" y2="70" stroke="#4B2757" stroke-width="5" stroke-linecap="round"/>
+                            <circle cx="50" cy="50" r="25" stroke="#4B2757" stroke-width="3" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-destaque mb-3">Tabagismo</h3>
+                    <p class="text-gray-600">Apoio para parar de fumar</p>
+                </div>
+
+                <!-- Card Espirometria -->
+                <div class="bg-white border-2 border-destaque rounded-2xl p-8 text-center card-hover">
+                    <div class="mb-6">
+                        <svg class="w-16 h-16 mx-auto" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="40" fill="#D1C0EF"/>
+                            <path d="M25 50 L35 40 L45 55 L55 35 L65 50 L75 45" stroke="#4B2757" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="35" cy="40" r="3" fill="#4B2757"/>
+                            <circle cx="45" cy="55" r="3" fill="#4B2757"/>
+                            <circle cx="55" cy="35" r="3" fill="#4B2757"/>
+                            <circle cx="65" cy="50" r="3" fill="#4B2757"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-destaque mb-3">Espirometria</h3>
+                    <p class="text-gray-600">Exames de função pulmonar</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Avaliações Section -->
+    <section class="py-20 px-6 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-bold text-center text-destaque mb-16">
+                O que dizem nossos pacientes
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+                <!-- Avaliação 1 - Nando Lop -->
+                <div class="bg-principal rounded-2xl p-8 card-hover">
+                    <div class="flex justify-center mb-4">
+                        <div class="flex space-x-1">
+                            <svg class="w-6 h-6 text-yellow-400 fill-current" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            <svg class="w-6 h-6 text-yellow-400 fill-current" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            <svg class="w-6 h-6 text-yellow-400 fill-current" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            <svg class="w-6 h-6 text-yellow-400 fill-current" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            <svg class="w-6 h-6 text-yellow-400 fill-current" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <blockquote class="text-lg text-destaque text-center leading-relaxed mb-6 italic">
+                        "Muito satisfeito com o atendimento das secretárias e o cuidado que a Dra Andréia tem com minha saúde. Parabéns pra vocês!"
+                    </blockquote>
+                    <div class="text-center">
+                        <p class="text-base font-semibold text-destaque">Nando Lop</p>
+                    </div>
+                </div>
+
+                <!-- Avaliação 2 - Nilza Franco -->
+                <div class="bg-principal rounded-2xl p-8 card-hover">
+                    <div class="flex justify-center mb-4">
+                        <div class="flex space-x-1">
+                            <svg class="w-6 h-6 text-yellow-400 fill-current" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            <svg class="w-6 h-6 text-yellow-400 fill-current" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            <svg class="w-6 h-6 text-yellow-400 fill-current" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            <svg class="w-6 h-6 text-yellow-400 fill-current" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            <svg class="w-6 h-6 text-yellow-400 fill-current" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <blockquote class="text-lg text-destaque text-center leading-relaxed mb-6 italic">
+                        "Foi muito boa, atendimento ótimo! Parabéns a equipe da Dra Andreia ❤️"
+                    </blockquote>
+                    <div class="text-center">
+                        <p class="text-base font-semibold text-destaque">Nilza Franco</p>
+                    </div>
+                </div>
+
+                <!-- Avaliação 3 - Rosangela -->
+                <div class="bg-principal rounded-2xl p-8 card-hover">
+                    <div class="flex justify-center mb-4">
+                        <div class="flex space-x-1">
+                            <svg class="w-6 h-6 text-yellow-400 fill-current" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            <svg class="w-6 h-6 text-yellow-400 fill-current" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            <svg class="w-6 h-6 text-yellow-400 fill-current" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            <svg class="w-6 h-6 text-yellow-400 fill-current" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            <svg class="w-6 h-6 text-yellow-400 fill-current" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <blockquote class="text-lg text-destaque text-center leading-relaxed mb-6 italic">
+                        "Dra Andreia é muito atenciosa, uma ótima profissional. Acolhe os pacientes com muito carinho, a clínica está de parabéns pelas secretárias que sempre dão muita atenção aos pacientes."
+                    </blockquote>
+                    <div class="text-center">
+                        <p class="text-base font-semibold text-destaque">Rosangela Ribeiro De Loyolla Dos Santos</p>
+                    </div>
+                </div>
+
+                <!-- Avaliação 4 - Adalgiza -->
+                <div class="bg-principal rounded-2xl p-8 card-hover">
+                    <div class="flex justify-center mb-4">
+                        <div class="flex space-x-1">
+                            <svg class="w-6 h-6 text-yellow-400 fill-current" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            <svg class="w-6 h-6 text-yellow-400 fill-current" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            <svg class="w-6 h-6 text-yellow-400 fill-current" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            <svg class="w-6 h-6 text-yellow-400 fill-current" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                            <svg class="w-6 h-6 text-yellow-400 fill-current" viewBox="0 0 24 24">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <blockquote class="text-lg text-destaque text-center leading-relaxed mb-6 italic">
+                        "Dra super atenciosa, respeitosa e em especial com idosos. Tive essa experiência com minha mãe. Super profissional."
+                    </blockquote>
+                    <div class="text-center">
+                        <p class="text-base font-semibold text-destaque">Adalgiza Nogueira De Azevedo</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre a Dra. Andréia Section -->
+    <section class="py-20 px-6 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-bold text-center text-destaque mb-16">
+                Sobre a Dra. Andréia Monteiro
+            </h2>
+            
+            <!-- Foto da Dra. -->
+            <div class="flex justify-center mb-12">
+                <div class="photo-placeholder max-w-md w-full">
+                    <div class="text-center">
+                        <svg class="w-20 h-20 mx-auto mb-4 text-gray-400" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                        </svg>
+                        <p class="text-gray-600 font-medium">Dra. Andréia Monteiro</p>
+                        <p class="text-sm text-gray-500 mt-2">Pneumologista CRM 124.066</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Experiência e Dedicação -->
+            <div class="max-w-4xl mx-auto">
+                <h3 class="text-3xl font-bold text-center text-destaque mb-12">Experiência e Dedicação</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Formação -->
+                    <div class="bg-principal rounded-2xl p-8 text-center card-hover">
+                        <div class="mb-6">
+                            <svg class="w-16 h-16 mx-auto" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="50" cy="50" r="40" fill="#4B2757"/>
+                                <path d="M30 45 L50 25 L70 45 L65 45 L65 70 L35 70 L35 45 Z" fill="white"/>
+                                <rect x="40" y="55" width="20" height="15" fill="#4B2757"/>
+                            </svg>
+                        </div>
+                        <h4 class="text-xl font-bold text-destaque mb-4">Formação</h4>
+                        <p class="text-gray-700 leading-relaxed">
+                            Graduada em Medicina com especialização em Pneumologia, sempre buscando as melhores práticas e tratamentos mais atualizados.
+                        </p>
+                    </div>
+
+                    <!-- Experiência -->
+                    <div class="bg-principal rounded-2xl p-8 text-center card-hover">
+                        <div class="mb-6">
+                            <svg class="w-16 h-16 mx-auto" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="50" cy="50" r="40" fill="#4B2757"/>
+                                <path d="M50 20 L60 35 L75 35 L65 45 L70 60 L50 50 L30 60 L35 45 L25 35 L40 35 Z" fill="white"/>
+                            </svg>
+                        </div>
+                        <h4 class="text-xl font-bold text-destaque mb-4">Experiência</h4>
+                        <p class="text-gray-700 leading-relaxed">
+                            Anos de dedicação ao cuidado respiratório, com foco no atendimento humanizado e personalizado para cada paciente.
+                        </p>
+                    </div>
+
+                    <!-- Missão -->
+                    <div class="bg-principal rounded-2xl p-8 text-center card-hover">
+                        <div class="mb-6">
+                            <svg class="w-16 h-16 mx-auto" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="50" cy="50" r="40" fill="#4B2757"/>
+                                <path d="M50 25 C60 25, 70 35, 70 50 C70 65, 60 75, 50 75 C40 75, 30 65, 30 50 C30 35, 40 25, 50 25 Z" fill="white"/>
+                                <circle cx="50" cy="50" r="8" fill="#4B2757"/>
+                            </svg>
+                        </div>
+                        <h4 class="text-xl font-bold text-destaque mb-4">Missão</h4>
+                        <p class="text-gray-700 leading-relaxed">
+                            Proporcionar qualidade de vida através de diagnósticos precisos e tratamentos eficazes em pneumologia.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- CTA Section -->
+    <section class="py-20 px-6 bg-principal">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl md:text-5xl font-bold text-destaque mb-6">
+                Cuide da sua saúde respiratória
+            </h2>
+            <p class="text-xl text-destaque mb-10 leading-relaxed">
+                Agende uma consulta e receba atendimento especializado com a Dra. Andréia Monteiro
+            </p>
+            <a href="#contato" class="inline-block bg-destaque hover-destaque text-white font-bold text-xl px-12 py-5 rounded-full transition-all duration-300 shadow-lg hover:shadow-xl">
+                Agende sua consulta!
+            </a>
+        </div>
+    </section>
+
+    <!-- Foto - Recepção -->
+    <section class="py-16 px-6 bg-white">
+        <div class="max-w-4xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-3xl font-bold text-destaque mb-4">Atendimento Personalizado</h3>
+                    <p class="text-lg text-gray-700 leading-relaxed">
+                        Nossa recepção foi projetada para recebê-lo com carinho e atenção. 
+                        Uma equipe dedicada está sempre pronta para atendê-lo com o cuidado que você merece.
+                    </p>
+                </div>
+                <div class="photo-placeholder">
+                    <div class="text-center">
+                        <svg class="w-16 h-16 mx-auto mb-4 text-gray-400" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z"/>
+                        </svg>
+                        <p class="text-gray-600 font-medium">Recepção</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato Section -->
+    <footer id="contato" class="py-16 px-6 bg-white">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold text-center text-destaque mb-12">
+                Informações de Contato
+            </h2>
+            <div class="bg-principal rounded-2xl p-10 text-center">
+                <div class="mb-8">
+                    <svg class="w-12 h-12 mx-auto mb-4" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M50 20C38 20 28 30 28 42C28 58 50 80 50 80C50 80 72 58 72 42C72 30 62 20 50 20Z" fill="#4B2757"/>
+                        <circle cx="50" cy="42" r="8" fill="white"/>
+                    </svg>
+                    <h3 class="text-2xl font-semibold text-destaque mb-4">Endereço</h3>
+                    <p class="text-lg text-destaque mb-2">Rua da Cultura, 245</p>
+                    <p class="text-lg text-destaque mb-6">São José do Rio Preto</p>
+                    
+                    <!-- Botão para abrir no Google Maps -->
+                    <a href="https://www.google.com/maps/search/?api=1&query=Rua+da+Cultura,+245,+São+José+do+Rio+Preto" 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="inline-flex items-center bg-destaque hover-destaque text-white font-semibold px-6 py-3 rounded-full transition-all duration-300 shadow-lg hover:shadow-xl">
+                        <svg class="w-5 h-5 mr-2" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                        </svg>
+                        Ver no Google Maps
+                    </a>
+                </div>
+                
+                <div class="border-t-2 border-destaque pt-8">
+                    <h3 class="text-xl font-semibold text-destaque mb-3">Credenciais</h3>
+                    <p class="text-lg text-destaque font-medium">CRM 124.066 | RQE 133.040</p>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-12">
+            <p class="text-gray-600">© 2024 Dra. Andréia Monteiro - Todos os direitos reservados</p>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante WhatsApp -->
+    <a href="https://wa.me/5517999999999?text=Olá! Gostaria de agendar uma consulta com a Dra. Andréia Monteiro." 
+       target="_blank" 
+       rel="noopener noreferrer"
+       class="whatsapp-float"
+       title="Fale conosco no WhatsApp">
+        <div class="flex items-center justify-center h-full">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893A11.821 11.821 0 0020.465 3.516"/>
+            </svg>
+        </div>
+    </a>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', function() {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const offsetTop = target.offsetTop - 80; // Account for fixed navbar
+                    window.scrollTo({
+                        top: offsetTop,
+                        behavior: 'smooth'
+                    });
+                    // Close mobile menu if open
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'99567a7416ede1ab',t:'MTc2MTYxMzAzOC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
+
